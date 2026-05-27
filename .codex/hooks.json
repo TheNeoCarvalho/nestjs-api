@@ -1,0 +1,12 @@
+{
+  "SessionStart": [
+    {
+      "hooks": [
+        {
+          "type": "command",
+          "command": "\"C:/Users/allex/Documents/Manoel/Dev/projeto/.codex/hooks/gsd-check-update.cmd\""
+        }
+      ]
+    }
+  ]
+}

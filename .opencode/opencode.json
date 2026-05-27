@@ -1,0 +1,11 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "permission": {
+    "read": {
+      "C:/Users/allex/Documents/Manoel/Dev/projeto/.opencode/get-shit-done/*": "allow"
+    },
+    "external_directory": {
+      "C:/Users/allex/Documents/Manoel/Dev/projeto/.opencode/get-shit-done/*": "allow"
+    }
+  }
+}

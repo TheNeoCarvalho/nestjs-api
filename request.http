@@ -1,0 +1,25 @@
+@token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI0YTg2Y2U2My05OTgyLTQ3YmQtOWM0Yi04MDZlMDMyZDVjYmEiLCJlbWFpbCI6InVzZXJAZXhhbXBsZS5jb20iLCJpYXQiOjE3Nzk5MDA1NzgsImV4cCI6MTc3OTkwNDE3OH0.7uV-5ybC2wTE3ccHaZcCQ5_quwn-rE42SobMRK4e8wo
+### REGISTER
+POST http://localhost:3000/auth/register
+Content-Type: application/json
+
+{
+    "email": "user@example.com",
+    "name": "Manoel",
+    "password": "123456"
+}
+
+### LOGIN
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+    "email": "user@example.com",
+    "password": "123456"
+}
+
+### ME
+GET http://localhost:3000/auth/me
+Content-Type: application/json
+Accept: application/json
+Authorization: Bearer {{token}}
